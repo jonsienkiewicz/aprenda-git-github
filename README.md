@@ -180,6 +180,10 @@ Para ver o que tem dentro de um arquivo usamos "cat <nome\_arquivo>".
 
 
 
+##### Iniciando um repositório
+
+
+
 Começamos a tornar a pasta especial usando o git nela. Para deixarmos a pasta "especial", usamos o comando "git init ." Ser especial, significa uma pasta que pode ter um repositório git, ou seja, podemos versionar os arquivos dentro dela:
 
 
@@ -291,6 +295,54 @@ ao realizar o commit novamente, temos a mensagem:
 
 
 Todos os checkpoints/commits ficam salvos dentro da pasta ".git". Não mexemos nessa pasta.
+
+
+
+Para criar e editar um arquivo, usamos um editor de texto dentro do bash. O nome do editor que vamos usar no bash é o "nano".
+
+
+
+nano <nome\_arquivo> -> cria arquivo e abre um editor de texto dentro do bash
+
+
+
+*$ git status*
+
+*On branch main*
+
+*Changes not staged for commit:* -> **mostra que os arquivos foram modificados**
+
+  *(use "git add <file>..." to update what will be committed)*
+
+  *(use "git restore <file>..." to discard changes in working directory)*
+
+        *modified:   README.md*
+
+        *modified:   comandos\_bash.txt*
+
+
+
+*Untracked files:*  <b>-> arquivo que nunca participou de nenhum commit/é novo.</b>
+
+  *(use "git add <file>..." to include in what will be committed)*
+
+        *comandos\_git.txt*
+
+
+
+*no changes added to commit (use "git add" and/or "git commit -a")*
+
+
+
+Para que os dois arquivos entrem no mesmo commit/checkpoint usamos o comando: "git add ."
+
+
+
+Git log -> **para vermos o histórico de todos os saves/checkpoints/commits na tela do bash**
+
+
+
+
 
 
 
