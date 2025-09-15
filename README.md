@@ -192,13 +192,13 @@ Para desfazer isso, basta excluir a nova pasta criada, a pasta ".git". Para isso
 
 
 
-git init . -> inicia um repositório git no diretório em que você está.
+git init . -> **inicia um repositório git no diretório em que você está.**
 
-rm -rf -> não pede confirmação e apaga todas as pastas de forma recursiva.
+rm -rf -> **não pede confirmação e apaga todas as pastas de forma recursiva.**
 
 
 
-git status -> mostra como está seu diretório
+git status -> **mostra como está seu diretório**
 
 
 
@@ -224,7 +224,91 @@ git status -> mostra como está seu diretório
 
 
 
-git add <nome\_arquivo>-> 
+git add <nome\_arquivo> -> **você escolhe o que você quer que seja adicionado para o commit**
+
+
+
+
+
+*On branch main*
+
+
+
+*No commits yet*
+
+
+
+*Changes to be committed:* -> **arquivo sinalizado pelo comando "git add" como arquivo que será adicionado ao checkpoint**
+
+  *(use "git rm --cached <file>..." to unstage)*
+
+        *new file:   comandos\_bash.txt*
+
+
+
+*Untracked files:*
+
+  *(use "git add <file>..." to include in what will be committed)*
+
+        *README.md*
+
+
+
+git commit -m "mensagem" -> **é o commit. Estamos criando um checkpoint e criando uma descrição.**
+
+
+
+na primeira vez, aparece um erro, pois,, todo commit deve ser assinado por alguém. para isso usamos:
+
+
+
+git config --global user.email "jonathan.sienkiewicz@gmail.com"
+
+git config --global user.name "Jonathan Sienkiewicz"
+
+
+
+ao realizar o commit novamente, temos a mensagem: 
+
+
+
+*$ git commit -m "primeiros comandos bash"*
+
+*\[main (root-commit) 708a0c0] primeiros comandos bash* <b>-> na main, criamos um commit com esse hash/identificador "*708a0c0*"</b>
+
+ *1 file changed, 3 insertions(+)* <b>-> um arquivo foi alterado, com 3 inserções (o arquivo tinha 3 linhas)</b>
+
+ *create mode 100644 comandos\_bash.txt* <b>-> criado</b>
+
+
+
+*$ git status*
+
+*On branch main* -> **onde você está**
+
+*nothing to commit, working tree clean* **-> significa que não há nenhum arquivo alterado para ser salvo**
+
+
+
+Todos os checkpoints/commits ficam salvos dentro da pasta ".git". Não mexemos nessa pasta.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
