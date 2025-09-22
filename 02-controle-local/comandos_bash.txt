@@ -1,5 +1,0 @@
-ls -> lista arquivos
-cd -> move entre diretórios
-pwd -> mostra diretório de trabalho
-cat -> exibe conteúdo do arquivo
-rm -rf <nome_arquivo/pasta> -> remove de forma forçada e recursivas todos os arquivos ou diretórios

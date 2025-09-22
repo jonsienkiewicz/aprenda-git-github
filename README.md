@@ -1,142 +1,27 @@
-# Aprenda Git e GitHub: Controle de Versão e Colaboração
+# 💼 Domínio de Git e GitHub - Fluxo Profissional
 
-Este repositório documenta minha jornada de aprendizado em Git e GitHub, seguindo o curso do Teo MeWhy. O foco é dominar o fluxo de trabalho moderno para versionamento de código e colaboração em projetos.
+Este repositório é a documentação do meu aprendizado prático em **Controle de Versão e Colaboração** com Git e GitHub. Foca em demonstrar a aplicação dos conceitos em um fluxo de trabalho real, similar ao utilizado no mercado.
 
-## 🗂️ Estrutura do Curso
+## Habilidades Demonstradas
 
-1.  **[01-conceitos-fundamentais](./01-conceitos-fundamentais/)**: Introdução, instalação e conceitos base.
-2.  **[02-controle-local](./02-controle-local/)**: Comandos para versionamento local (`add`, `commit`, `status`).
-3.  **[03-ramificacao-branches](./03-ramificacao-branches/)**: Criação e manipulação de branches.
-4.  **[04-repositorios-remotos](./04-repositorios-remotos/)**: Integração com GitHub (`push`, `pull`).
-5.  **[05-trabalho-em-equipo](./05-trabalho-em-equipo/)**: Pull Requests, resolução de conflitos e forks.
-6.  **[06-fluxos-trabalho](./06-fluxos-trabalho/)**: Git Flow e metodologias.
-7.  **[07-boas-praticas](./07-boas-praticas/)**: Arquivos .gitignore e .gitkeep.
+- ✅ **Setup e Configuração** de ambiente Git
+- ✅ **Controle de Versão** local com commits semânticos
+- ✅ **Trabalho com Branches** e resolução de conflitos
+- ✅ **Colaboração** via GitHub (Pull Requests, Code Review)
+- ✅ **Boas Práticas** (Git Flow, .gitignore, .gitkeep)
+- ✅ **Aplicação Prática** em projeto simulado
 
-## 🎯 Objetivo
+## Estrutura do Repositório
 
-Versionar projetos com profissionalismo, colaborar efetivamente em equipe usando GitHub e seguir boas práticas industriais de desenvolvimento de software.
+| Pasta | Habilidade |
+| :--- | :--- |
+| [🔧 setup e configuracao](./02-setup-configuracao) | Configuração de ambiente |
+| [🗂️ controle de versao local](./04-iniciando-repositorio) | Core do Git |
+| [🌿 trabalho com branches](./06-trabalhando-branches) | Branching e Merging |
+| [🤝 colaboração com github](./07-repositorios-remotos-github) | Trabalho em Equipe |
+| [⚙️ boas praticas e fluxos](./08-boas-praticas) | Padrões Profissionais |
+| [🚀 projeto pratico](./06-projeto-pratico) | **Aplicação Real** |
 
 ---
 
-*Este repositório está em construção ativa durante meu aprendizado.*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
+*Este repositório está em evolução constante como parte da minha jornada em Data Science.*
